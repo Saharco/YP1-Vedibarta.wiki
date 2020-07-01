@@ -1,8 +1,8 @@
 ## Introduction
 The app's database is Firebase Firestore. Except for when the database is used in production, we also need a non-live version in order to both perform automated integration tests and to manually play around with the app while the app is still being developed. That's why we implemented a very simple mechanism that split the database into multiple versions. Each version could be one of the following 3 version-types:
-* [Development](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#development)
-* [Production](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#production)
-* [Test](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#test)
+* [Development](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-Versioning#development)
+* [Production](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-Versioning#production)
+* [Test](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-Versioning#test)
 
 Every version-type is represented as a collection and resides in the root path of the database. All of these collections contains multiple documents, each representing a specific database version.  
 
