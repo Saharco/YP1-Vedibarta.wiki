@@ -3,11 +3,11 @@ This page describes the various types of documents, and the general structure of
 
 ## General Structure
 These are the the various types of documents that can be found in our system:  
-* [Student](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#student)
-* [Teacher](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#teacher)
-* [Chat](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#chat)
-* [Class](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#class)
-* [AbuseReport](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#abuse-report)
+* [Student](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-Structure#student)
+* [Teacher](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-Structure#teacher)
+* [Chat](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-Structure#chat)
+* [Class](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-Structure#class)
+* [AbuseReport](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-Structure#abuse-report)
 
 All documents of a specific type can be found under the document of the wanted version, in their own collection. The general structure of the database looks like so:
 ```
