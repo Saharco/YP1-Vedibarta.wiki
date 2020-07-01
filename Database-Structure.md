@@ -1,0 +1,72 @@
+## Introduction
+This page describes the various types of documents, and the general structure of the newest [version](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-Versioning) of our database. The database itself can be found at <https://console.firebase.google.com/project/vedibarta-83bcf/database/firestore/data~2F>.  
+
+## General Structure
+These are the the various types of documents that can be found in our system:  
+* [Student](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#student)
+* [Teacher](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#teacher)
+* [Chat](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#chat)
+* [Class](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#class)
+* [AbuseReport](https://github.com/Saharco/YP1-Vedibarta/wiki/_new#abuse-report)
+
+All documents of a specific type can be found under the document of the wanted version, in their own collection. The general structure of the database looks like so:
+```
+<collection>
+ development
+     |     <document>
+     | - - - 1.0.0
+     |         |          . . .
+     | - - - 1.0.1
+     |         |          . . .
+     | - - - 1.0.2
+     |         |       <collection>
+     |         | - - -   students
+     |         | - - -   teachers
+     |         | - - -    chats
+     |         | - - -   classes
+     |         | - - - abuseReports
+ production
+     |       . . .
+   tests
+     |       . . .
+```
+
+## Document Types
+Following is a full description of each document-type:  
+### Student
+A student document contains the following fields:
+* uid:              String (an authentication token)
+* name:             String
+* gender:           String (one of: "MALE", "FEMALE", "NONE")
+* photo:            String (a URL reference)
+* grade:            String (one of: "TENTH", "ELEVENTH", "TWELFTH")
+* region:           String
+* school:           String
+* characteristics:  Map<String, Boolean>
+* hobbies:          Array<String>
+
+> **Note**: the reason the characteristics field is of type Map<String, Boolean> is so that we could filter students based on the existence of any characteristic. It also allows us to change the supported characteristics list dynamically.  
+
+### Teacher
+A teacher document contains the following fields:
+* uid:                    String (an authentication token)
+* name:                   String
+* gender:                 String (one of: "MALE", "FEMALE", "NONE")
+* photo:                  String (a URL reference)
+* grades:                 Map<String, Boolean>
+* regions:                Array<String>
+* schools:                Array<String>
+* schoolCharacteristics:  Map<String, Boolean>
+* teachingSubjects:       Map<String, Boolean>
+* timetable:              Map<String, Boolean> (keys in the format: "\<WEEKDAY\>$\<HOUR\>")
+
+> **Note**: the reason the grades, schoolCharacteristics, teachingSubjects and timetable fields are of type Map<String, Boolean> is so that we could filter teacher based on the existence of any specific value. It also allows us to change the supported grades/characteristics/subjects lists dynamically.  
+
+### Chat
+A chat document contains the following fields:
+
+### Class
+A class document contains the following fields:
+
+### Abuse-Report
+An abuse-report document contains the following fields:
