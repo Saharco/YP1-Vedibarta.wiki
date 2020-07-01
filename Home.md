@@ -5,3 +5,4 @@ Firstly, you should read about the app's general architecture in the following l
 
 For descriptions of the database's structure and communication with it please refer to:
 1. [Database-Versioning](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-Versioning)
+2. [Database Structure](https://github.com/Saharco/YP1-Vedibarta/wiki/Database-structure)
